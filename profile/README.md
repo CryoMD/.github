@@ -36,6 +36,9 @@ MDSPACE is structured into three distinct layers to ensure flexibility and reusa
 
 Our development is split across several repositories to separate core logic from packaging and external forks.
 
+<img width="4799" height="2329" alt="orga_repo" src="https://github.com/user-attachments/assets/83139b8a-372c-4a87-8df2-4861a318404d" />
+[orga_repo.svg]()
+
 ### 📦 Public Repositories
 
 - mdspace-genesis: Our maintained fork of GENESIS, featuring MDSPACE-specific fixes and build adaptations.
