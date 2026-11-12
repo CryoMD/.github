@@ -36,8 +36,7 @@ CryoMD is structured into three distinct layers to ensure flexibility and reusab
 
 Our development is split across several repositories to separate core logic from packaging and external forks.
 
-<img width="4799" height="2329" alt="orga_repo" src="https://github.com/user-attachments/assets/83139b8a-372c-4a87-8df2-4861a318404d" />
-[orga_repo.svg]()
+<img width="4799" height="2329" alt="647809961-83139b8a-372c-4a87-8df2-4861a318404d" src="https://github.com/user-attachments/assets/5ee8bc56-6253-4983-8d11-e4758aff1377" />
 
 ### 📦 Public Repositories
 
